@@ -67,3 +67,21 @@ body[data-mode="nightmare"] .restricted-banner{background:#a31621;color:#fff}
 body[data-mode="nightmare"] .detail-visual{border-color:#a31621;box-shadow:8px 8px 0 #000}
 
 .content-warning{margin:22px 0 0;font-size:10px;letter-spacing:.14em;color:#b23a5e;border:1px solid #d9b3c1;background:#fffafc;padding:9px 12px;display:inline-block}body[data-mode="nightmare"] .content-warning{color:#e5484d;border-color:#a31621;background:#170b10}
+
+/* ===== v3 cutecore photo fragments ===== */
+.art-window{background-image:url("assets/cute-angel.jpg");background-size:cover;background-position:center}
+.window-sky{display:none}
+.cute-heading{margin-top:64px}
+.cute-note{font-size:10px;letter-spacing:.12em;color:var(--muted)}
+.cute-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:0 auto 10px}
+.cute-item{margin:0;position:relative;overflow:hidden;border:1px solid #221419;background:#fffafc;box-shadow:4px 4px 0 #22141914}
+.cute-item img{width:100%;height:210px;object-fit:cover;display:block}
+.cute-item.wide{grid-column:span 2}
+.cute-item.wide img{height:210px}
+.cute-item figcaption{position:absolute;left:0;right:0;bottom:0;padding:16px 10px 8px;font-size:9px;letter-spacing:.14em;color:#fff;background:linear-gradient(transparent,#221419b8)}
+body[data-mode="nightmare"] .cute-item{border-color:#a31621;box-shadow:4px 4px 0 #000}
+body[data-mode="nightmare"] .cute-item img{filter:saturate(.55) contrast(1.08) brightness(.86)}
+body[data-mode="nightmare"] .cute-item.horror img{filter:saturate(.8) contrast(1.15) brightness(.95)}
+body[data-mode="nightmare"] .art-window{background-image:url("assets/cute-horror-doll.jpg")}
+#secret-view .secret-heading{background:linear-gradient(#0b0508cc,#0b0508e6),url("assets/cute-horror-doll.jpg") center/cover;padding:70px 20px 45px}
+@media(max-width:800px){.cute-grid{grid-template-columns:1fr 1fr}.cute-item img{height:160px}.cute-item.wide img{height:160px}}
