@@ -17,3 +17,53 @@ body[data-mode="nightmare"] .hero-shell:after{content:"";position:absolute;inset
 @media(max-width:560px){.topbar{flex-wrap:wrap;height:auto;min-height:68px;padding:12px 15px;gap:10px}.brand{font-size:14px}.main-nav{order:3;width:100%;height:30px;justify-content:center;gap:35px}.top-actions{margin-left:auto}.hero-shell{padding:55px 23px 65px}.hero-copy h1{font-size:58px}.hero-lead{font-size:11px}.hero-buttons{gap:15px;flex-wrap:wrap}.hero-art{height:290px;transform:scale(.88);margin:-2px -20px}.hero-frame{left:12%;width:185px;height:245px}.art-window{right:10%;width:155px;height:220px}.orbit{width:300px;height:300px}.orbit-two{width:350px;height:245px}.hero-bottom{font-size:6px;gap:8px}.scroll-line{width:30px}.home-lower{padding:48px 20px}.section-heading{align-items:start;gap:15px}.section-heading h2{font-size:33px}.underlined-link{font-size:7px;max-width:105px;text-align:right}.preview-grid{grid-template-columns:1fr 1fr}.preview-grid .treasure-card:last-child{display:none}.treasure-image{height:150px}.status-strip{grid-template-columns:1fr 1fr;margin-top:40px}.page-heading{padding:55px 20px 30px}.page-heading h1,.secret-heading h1{font-size:49px}.collection-tools{grid-template-columns:1fr 1fr;padding:0 18px}.search-box{grid-column:span 2}.collection-tools select{height:40px}.tag-row,.results-line,.collection-grid{padding-left:18px;padding-right:18px}.collection-grid{grid-template-columns:1fr 1fr;gap:13px}.treasure-card{padding:7px}.treasure-image{height:155px}.card-title{font-size:20px}.card-description{font-size:9px}.detail-topline{margin-top:20px}.detail-layout{grid-template-columns:1fr;gap:10px}.detail-visual{min-height:340px}.detail-copy{padding:10px 0}.detail-copy h1{font-size:46px}.archive-dashboard{grid-template-columns:1fr 1fr;padding:0 18px}.dashboard-card{padding:18px;min-height:145px}.archive-columns{grid-template-columns:1fr;padding:0 18px}.secret-grid{grid-template-columns:1fr;padding:0 18px 25px}.restricted-banner{margin-left:18px;margin-right:18px;font-size:7px}.site-footer{padding:18px;gap:10px;font-size:6px}.error-art{font-size:110px}.error-view h1{font-size:33px}.desktop-only{display:none}}
 
 .item-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top center;z-index:1}.detail-visual .item-photo{inset:0}.treasure-image:before{z-index:2}
+
+/* ===== v2 theme: cute horror coquette (reference: pale lace + black + blood red) ===== */
+:root{--paper:#fffafc;--ink:#221419;--muted:#7a5a68;--line:#d9b3c1;--pink:#f3cfdd;--pink-deep:#b23a5e;--serif:"Cormorant Garamond","Noto Serif JP",serif}
+body{background:#f6eef1;color:var(--ink)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 15% 0%,#fff 0,transparent 34%),radial-gradient(circle at 90% 12%,#f7d7e4 0,transparent 30%);z-index:-1}
+.topbar{background:#fffafcf2;border-bottom:3px double #221419;backdrop-filter:blur(8px)}
+.brand{color:#221419}.brand-mark{color:#b23a5e}
+.nav-link{color:#7a5a68}.nav-link.active{color:#b23a5e;border-bottom:1px solid #b23a5e}
+.mode-switch{border:1px solid #221419;background:#fff;color:#221419}
+.icon-button{border:1px solid #d9b3c1;color:#b23a5e;background:#fff}
+.hero-shell{background:linear-gradient(180deg,#fffafc,#f9e6ee);border-bottom:3px double #221419}
+.hero-copy h1 em{color:#b23a5e}
+.eyebrow{color:#b23a5e;letter-spacing:.28em}
+.primary-button{background:#221419;color:#fffafc;border:1px solid #221419;box-shadow:4px 4px 0 #e8a7bf}
+.primary-button:hover{background:#b23a5e}
+.text-button{color:#b23a5e}
+.hero-frame{background:#fffafc;border:2px solid #221419;box-shadow:8px 8px 0 #22141922,0 24px 50px #b23a5e26}
+.frame-inner{border:1px solid #b23a5e;color:#221419}
+.art-window{border:2px solid #221419;background:#f3cfdd}
+.moon{background:#fffafc;border:2px solid #221419;box-shadow:0 0 0 6px #f3cfdd}
+.treasure-card{background:#fffafc;border:1px solid #221419;box-shadow:4px 4px 0 #22141914}
+.treasure-card:hover{box-shadow:7px 7px 0 #b23a5e33}
+.treasure-image{border:1px solid #d9b3c1}
+.card-meta{color:#b23a5e}
+.tag-chip{border-color:#221419;color:#7a5a68;background:#fffafc}
+.tag-chip.active,.tag-chip:hover{background:#221419;color:#fffafc;border-color:#221419}
+.dashboard-card,.paper-panel{background:#fffafc;border:1px solid #221419;box-shadow:4px 4px 0 #22141912}
+.search-box,.collection-tools select{border-color:#221419;background:#fffafc}
+.detail-visual{border:2px solid #221419;box-shadow:8px 8px 0 #22141918}
+.favorite-button{border-color:#221419}
+.site-footer{border-top:3px double #221419;background:#fffafc;color:#7a5a68}
+/* ===== ura / nightmare: black lace, blood red, gro-horror ===== */
+body[data-mode="nightmare"]{--paper:#170b10;--ink:#f3dbe4;--muted:#b98a9c;--line:#5c2233;--pink:#3a1220;--pink-deep:#e5484d;background:#0b0508;color:#f3dbe4}
+body[data-mode="nightmare"]:before{background:radial-gradient(circle at 20% 0%,#3a0d18 0,transparent 38%),radial-gradient(circle at 85% 15%,#22060d 0,transparent 32%)}
+body[data-mode="nightmare"] .topbar{background:#0b0508f2;border-bottom:3px double #a31621}
+body[data-mode="nightmare"] .brand{color:#f3dbe4}
+body[data-mode="nightmare"] .hero-shell{background:linear-gradient(180deg,#12060b,#1d0a12);border-bottom:3px double #a31621}
+body[data-mode="nightmare"] .hero-copy h1 em{color:#e5484d;text-shadow:0 0 18px #a3162166}
+body[data-mode="nightmare"] .primary-button{background:#a31621;border-color:#e5484d;box-shadow:4px 4px 0 #000}
+body[data-mode="nightmare"] .hero-frame{background:#170b10;border-color:#e5484d;box-shadow:8px 8px 0 #000,0 0 34px #a3162133}
+body[data-mode="nightmare"] .frame-inner{border-color:#a31621;color:#f3dbe4}
+body[data-mode="nightmare"] .treasure-card{background:#170b10;border-color:#5c2233;box-shadow:4px 4px 0 #000}
+body[data-mode="nightmare"] .treasure-image{border-color:#5c2233;filter:saturate(.72) contrast(1.06)}
+body[data-mode="nightmare"] .dashboard-card,body[data-mode="nightmare"] .paper-panel{background:#170b10;border-color:#5c2233}
+body[data-mode="nightmare"] .site-footer{background:#0b0508;border-top:3px double #a31621;color:#b98a9c}
+body[data-mode="nightmare"] .secret-card{border-color:#a31621;background:#14060b;box-shadow:5px 5px 0 #000}
+body[data-mode="nightmare"] .restricted-banner{background:#a31621;color:#fff}
+body[data-mode="nightmare"] .detail-visual{border-color:#a31621;box-shadow:8px 8px 0 #000}
+
+.content-warning{margin:22px 0 0;font-size:10px;letter-spacing:.14em;color:#b23a5e;border:1px solid #d9b3c1;background:#fffafc;padding:9px 12px;display:inline-block}body[data-mode="nightmare"] .content-warning{color:#e5484d;border-color:#a31621;background:#170b10}
