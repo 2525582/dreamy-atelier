@@ -103,3 +103,43 @@ body.nightmare .gate-warn{border-color:#a31621}
   .char-icon img{width:72px;height:72px}
   .big-photo img{height:300px}
 }
+
+/* ===== v4.1 palette: fluorescent pink x black x red, white only a little ===== */
+body{background:#0b0408;color:#ffd9ef;background-image:radial-gradient(#ff4fd840 1px,transparent 1.4px),radial-gradient(#a3162140 1px,transparent 1.4px);background-size:26px 26px,42px 42px}
+#gate{background:#0b0408}
+.gate-small{color:#ff4fd8}
+#gate-cameo{border-color:#ff4fd8;box-shadow:0 0 0 6px #0b0408,0 0 0 8px #ff2d40,0 0 42px #ff4fd866}
+.gate-tap{color:#ffd9ef}
+.gate-warn{color:#ff8fb0;border-color:#ff2d40;background:#14060d}
+.gate-warn span{color:#c96a84}
+.gate-date{color:#a55270}
+.room-head h1{color:#ffd9ef}
+.room-head h1 em{color:#ff4fd8;text-shadow:0 0 16px #ff4fd880}
+.head-sub{color:#ffb7e3}
+.deco-line{color:#ff4fd8}
+.select-note{color:#ff8fd0}
+.char-icon img{border-color:#ff4fd8;box-shadow:3px 3px 0 #ff2d40;background:#14060d}
+.char-icon span{color:#ffd9ef}
+.photo{background:#14060d;border-color:#ff4fd8;box-shadow:0 10px 26px #ff4fd826}
+.photo:before{background:#ffd9efcc;border-color:#ff4fd8}
+.photo figcaption{color:#ffb7e3}
+.memo{background:#14060d;border-color:#ff4fd8;color:#ffd9ef;background-image:repeating-linear-gradient(transparent,transparent 30px,#ff4fd81c 31px);box-shadow:0 8px 22px #000}
+.memo-title{color:#ff4fd8}
+.diary,.updates{background:#14060d;border-color:#ff4fd8;color:#ffd9ef}
+.diary h2,.updates h2{color:#ff4fd8}
+.diary li,.updates li{border-bottom-color:#ff2d4055}
+.diary time,.updates time{color:#ff5c70}
+.char-hero img.main{border-color:#ff4fd8;box-shadow:8px 8px 0 #ff2d40}
+.char-name small{color:#ff4fd8}
+.char-profile div{border-bottom-color:#ff2d4066}
+.char-profile dt{color:#ff4fd8}
+.char-quote{color:#ffb7e3}
+.char-poem{color:#ffd9ef}
+.back-btn{color:#ff4fd8}
+.secret-lead{color:#ff8fb0}
+.room-foot{border-top-color:#ff4fd8;color:#c97a96}
+.foot-small{color:#8a4460}
+#foot-star{color:#ff4fd8}
+.memo.dark{border-color:#ff2d40}
+body.nightmare{background:#070203}
+body.nightmare .photo,body.nightmare .memo,body.nightmare .diary,body.nightmare .updates{border-color:#ff2d40}
