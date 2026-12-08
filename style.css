@@ -158,3 +158,7 @@ body.nightmare .photo,body.nightmare .memo,body.nightmare .diary,body.nightmare 
 .char-profile div{border-bottom:1px dotted #ff2d40;box-shadow:0 3px 0 -2px #ff4fd866}
 .big-photo{outline:1px solid #ff8fb0;outline-offset:6px}
 .secret-title{text-shadow:2px 2px 0 #ff2d40,-1px -1px 0 #ff4fd8}
+
+/* ura toggle */
+#ura-toggle{font-family:"Yomogi",cursive;font-size:13px;color:#ff8fd0;border:1px dashed #ff4fd8;padding:3px 14px;margin-right:12px;border-radius:999px}
+body.nightmare #ura-toggle{color:#ff5c70;border-color:#ff2d40}

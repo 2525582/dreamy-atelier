@@ -63,6 +63,11 @@ $$(".char-icon").forEach(b => b.addEventListener("click", () => openChar(b.datas
 $("#back-home").addEventListener("click", () => show("#home-view"));
 $("#back-from-secret").addEventListener("click", () => { document.body.classList.remove("nightmare"); show("#home-view"); });
 
+$("#ura-toggle").addEventListener("click", () => {
+  const on = document.body.classList.toggle("nightmare");
+  $("#ura-toggle").textContent = on ? "おもてモード" : "うらモード";
+});
+
 let starClicks = 0;
 $("#foot-star").addEventListener("click", () => {
   starClicks++;
