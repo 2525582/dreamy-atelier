@@ -143,3 +143,18 @@ body{background:#0b0408;color:#ffd9ef;background-image:radial-gradient(#ff4fd840
 .memo.dark{border-color:#ff2d40}
 body.nightmare{background:#070203}
 body.nightmare .photo,body.nightmare .memo,body.nightmare .diary,body.nightmare .updates{border-color:#ff2d40}
+
+/* ===== v4.2 frill UI: scalloped frills + overlapping layered lines ===== */
+.photo{outline:1px solid #ffd9ef;outline-offset:5px}
+.photo:after{content:"";position:absolute;left:2px;right:2px;bottom:-10px;height:10px;background:radial-gradient(circle at 7px -2px,#ff4fd8 6px,transparent 7px);background-size:16px 10px;opacity:.85;pointer-events:none}
+.memo,.diary,.updates{position:relative;box-shadow:0 0 0 3px #0b0408,0 0 0 4px #ff4fd8,0 0 0 7px #0b0408,0 0 0 8px #ff2d40}
+.memo:after,.diary:after,.updates:after{content:"";position:absolute;left:4px;right:4px;top:-9px;height:10px;background:radial-gradient(circle at 7px 8px,#ff4fd8 6px,transparent 7px);background-size:16px 10px;opacity:.9;pointer-events:none}
+.room-head{border-top:6px double #ff4fd8;border-bottom:6px double #ff2d40;padding-top:22px;position:relative}
+.room-head:after{content:"";position:absolute;left:8%;right:8%;bottom:-7px;border-bottom:1px solid #ffd9ef;opacity:.7}
+.char-icon img{outline:1px solid #ffd9ef;outline-offset:4px}
+.char-hero img.main{box-shadow:0 0 0 5px #14060d,0 0 0 7px #ff4fd8,0 0 0 11px #14060d,0 0 0 12px #ff2d40,14px 14px 0 #ff2d4055}
+#gate-cameo{outline:2px dashed #ff8fd0;outline-offset:7px}
+.diary h2,.updates h2{border-bottom:4px double #ff2d40;padding-bottom:6px;box-shadow:0 5px 0 -3px #ff4fd8}
+.char-profile div{border-bottom:1px dotted #ff2d40;box-shadow:0 3px 0 -2px #ff4fd866}
+.big-photo{outline:1px solid #ff8fb0;outline-offset:6px}
+.secret-title{text-shadow:2px 2px 0 #ff2d40,-1px -1px 0 #ff4fd8}
