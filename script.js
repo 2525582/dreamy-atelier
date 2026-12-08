@@ -1,72 +1,74 @@
-/* DREAMY ATELIER — editable collection data */
-const collections = [
-  {id:"007",title:"Shiro",category:"CHARACTER",date:"2026-12-08",description:"誰にも葬られなかったから、誰かを葬る役目をもらった少女。自分の葬式が始まるのを、もう89年待っている。",image:"assets/shiro.jpg",fields:[["名前","シロ"],["種族","未葬人＜まだ葬られていない者＞"],["年齢","外見16歳／死んでから89年"],["性別","女"],["身長","148cm"],["好きなもの","静かな葬儀場、白い百合、冷めたミルク、誰にも踏まれていない雪"],["嫌いなもの","鏡、自分の名前が呼ばれること、終わらないお別れ"],["見た目","銀髪の超ロング、ぱっつん前髪、白いレースのヘッドドレスに白いリボン、白いフリルドレス、胸に金のカメオペンダント。目は薄い青灰色で、目の下がうっすら赤い。"],["設定","胸のカメオの肖像は、次に死ぬ人の顔にゆっくり変わっていく。顔が完成したらシロが迎えに来る。本人は悪意ゼロで、怖くないように白くてきれいな格好で迎えに行く。自分のカメオだけは永遠に空白で、自分は誰にも迎えに来てもらえない。"],["台詞","大丈夫。痛くないようにするから。……わたしの時は、誰も来なかっただけ"]],tags:["unburied","white","funeral","original"],art:"orb",color:"linear-gradient(145deg,#e8e6ee,#cfd6e4)"},
-  {id:"008",title:"Mero",category:"CHARACTER",date:"2026-12-08",description:"「かわいい」って言われない日は、鏡の中で1歳ずつ腐っていく。だから今日も世界で一番かわいく死にかけている。",image:"assets/mero.jpg",fields:[["名前","メロ"],["種族","人間"],["年齢","18歳"],["性別","女"],["身長","158cm"],["好きなもの","頭のケーキ、激甘スイーツ、ピンク、褒め言葉、鏡"],["嫌いなもの","苦いもの、無視、すっぴんを見られること、誕生日"],["見た目","ピンク寄りの茶髪の縦ロール高ツインテール、頭にケーキの帽子、ハートやリボンのヘアピン、ピンクのフリルキャミ、ピンクのヒョウ柄ファーカーディガン、ハートのバックルのピンクベルト、黒のフリルミニスカート。目は濃いピンク。"],["設定","頭のケーキは飾りじゃなく、自分の命のロウソク代わり。褒められると甘いものが食べたくなり、食べると若くいられる、呪いのような体質。誰にも見られていない時間に耐えられず、ずっと誰かの視線を探している。シロのカメオに一番映りたくないのに、一番映りたがっている。"],["台詞","ねえ、今日のあたし、ちゃんと死ぬほどかわいい？"]],tags:["human","pink","gyaru","original"],art:"ribbon",color:"linear-gradient(145deg,#f7dce9,#f3b8d2)"},
-  {id:"009",title:"Neru",category:"CHARACTER",date:"2026-12-08",description:"眠れない人の枕元に座って、最後の夢だけは優しくしてあげる。代わりに、その人の「明日」をもらっていく。",image:"assets/neru.jpg",fields:[["名前","ネル"],["種族","使者＜眠りの天使＞"],["年齢","不明（本人は「起きた回数で数えてる」）"],["性別","女（自称）"],["身長","155cm"],["好きなもの","昼寝、温かい布団、うさぎ、静かな病室、泡みたいに消える夢"],["嫌いなもの","目覚まし時計、朝、コーヒー、起こされること"],["見た目","銀髪ロング、水色のうさ耳フード（猫耳付き）、水色ジャージに白いメイドエプロン、胸に白い羽根のワッペン、髪に水色の稲妻ヘアピン。目は水色。"],["設定","うさ耳フードは耳ではなく、眠れない人の声を拾うアンテナ。メイド服は「お世話する姿が一番安心されるから」という計算。膝枕で眠らせた人の夢を食べて生きていて、満腹になると数日寝続ける。担当は死と眠りの境目。"],["台詞","もうちょっとだけ、起きてていいよ。夢の準備、まだ終わってないから"]],tags:["messenger","sleep","angel","original"],art:"orb",color:"linear-gradient(145deg,#d9eaf5,#bcd8ee)"},
-  {id:"001",title:"Celestia",category:"CHARACTER",date:"2026-11-28",description:"A little keeper of forgotten stars, wrapped in a quiet afternoon dream.",fields:[["NAME","Celestia"],["READING","セレスティア"],["CONCEPT COLOR","Pearl Pink"],["APPEARANCE","Long pearl-colored hair, soft lilac eyes and delicate star ornaments."],["PERSONALITY","Gentle, curious and a little absent-minded."],["PROMPT","masterpiece, best quality, dreamy fantasy girl, pearlescent hair, delicate lace, soft pink lighting"],["MODEL / LORA","Tsubaki.3 / custom mix"],["NOTES","Born from a tiny idea written in the margin of a notebook."]],tags:["fantasy","girl","pink","original"],art:"orb",color:"linear-gradient(145deg,#f7dce9,#d9e8f5)"},
-  {id:"002",title:"Rosewater Room",category:"ILLUSTRATION",date:"2026-11-24",description:"A quiet room where the afternoon light turns everything into rosewater.",fields:[["TITLE","Rosewater Room"],["CREATED","2026.11.24"],["MOOD","Soft / Dreamy / Nostalgic"],["DESCRIPTION","A pastel interior study filled with lace curtains, flowers and warm light."],["PROMPT","pastel fantasy interior, rose pink room, lace curtains, flowers, dreamy sunlight, intricate details"],["NOTES","Color study and composition reference."]],tags:["interior","pastel","study"],art:"plant",color:"linear-gradient(145deg,#e9d9ef,#f6dce2)"},
-  {id:"003",title:"Velvet Spell",category:"PROMPT",date:"2026-11-19",description:"A reusable prompt recipe for soft velvet textures and magical details.",fields:[["PROMPT","Velvet Spell"],["POSITIVE PROMPT","masterpiece, high quality, soft semi-realistic anime illustration, intricate velvet fabric, delicate lace, translucent lighting, refined lineart, smooth rendering"],["NEGATIVE PROMPT","low quality, blurry, noisy texture, grain, rough sketch, extra fingers, text, watermark"],["STYLE","Soft semi-realistic fantasy"],["NOTES","Adjust lighting and palette to fit each character."]],tags:["prompt","texture","quality"],art:"ribbon",color:"linear-gradient(145deg,#eadcf4,#f5dbe6)"},
-  {id:"004",title:"Lumière",category:"LORA",date:"2026-11-12",description:"A gentle style companion for luminous details and airy colors.",fields:[["NAME","Lumière Detail"],["TYPE","Style LoRA"],["TRIGGER WORD","lumieredetail"],["BASE MODEL","Illustration / anime compatible"],["NOTES","Use a light weight first and adjust to the base model."]],tags:["lora","style","light"],art:"orb",color:"linear-gradient(145deg,#d9eaf5,#e9ddf8)"},
-  {id:"005",title:"Sugarcloud Garden",category:"ILLUSTRATION",date:"2026-11-08",description:"A floating garden made of cotton-candy clouds and tiny flowers.",fields:[["TITLE","Sugarcloud Garden"],["THEME","Floating garden"],["COLOR PALETTE","Baby pink / Lavender / Sky blue"],["DESCRIPTION","A whimsical fantasy landscape with tiny flowers and soft clouds."],["PROMPT","fantasy floating garden, cotton candy clouds, pastel flowers, dreamy sky, magical atmosphere"],["NOTES","A collection of background and environment ideas."]],tags:["landscape","cloud","pastel"],art:"plant",color:"linear-gradient(145deg,#d7eaf5,#f4dbea)"},
-  {id:"006",title:"Moonmilk",category:"MODEL",date:"2026-10-30",description:"A model note card for soft colors, delicate faces and gentle lighting.",fields:[["MODEL NAME","Moonmilk (sample entry)"],["STYLE","Pastel anime illustration"],["STRENGTH","Soft light / clean details"],["USAGE NOTES","Compare results with different samplers and prompt weights."],["LINK","Add your model URL here."]],tags:["model","reference","soft"],art:"ribbon",color:"linear-gradient(145deg,#e8ddf6,#f7e4e9)"}
-];
-const secretCollections = [
-  {id:"X-004",title:"The Doll That Waits",description:"Its little chair is always warm. The owner field has been withheld.",art:"doll",tags:["RESTRICTED","UNKNOWN"],fields:[["SUBJECT","████████"],["OWNER","[CONTENT WITHHELD]"],["LAST SEEN","Yesterday. Maybe."],["NOTE","Do not move the chair."]]},
-  {id:"X-013",title:"A Flower Out of Season",description:"The image record appears damaged. The flower is not in the original inventory.",art:"flower",tags:["CORRUPTED","UNLISTED"],fields:[["OBJECT","██████ FLOWER"],["ORIGIN","UNKNOWN"],["IMAGE STATUS","CORRUPTED"],["NOTE","It was not blooming before."]]}
-];
-const dailyMessages = ["新しい夢が、あなたを待っている。","今日のアトリエは花ざかり。","あせらなくていいよ。小さなものにも、ちゃんと居場所がある。","小さな思いつきが、ひとつの世界になる。","星が、机の上に何か置いていったみたい。"];
-const nightmareMessages = ["また来たね。","このファイル、もう誰かが開けている。","この部屋、昨日はなかった。","人形の数を、数えないで。","記録庫は、違うはずの今日を覚えている。"];
+/* DREAMY ATELIER v4 — gate / char pages / secret room */
+const CHARS = {
+  shiro: {
+    name: "シロ", en: "SHIRO", img: "assets/shiro.jpg", alt: "assets/shiro-alt.jpg",
+    poem: "誰にも葬られなかったから、誰かを葬る役目をもらった少女。<br>自分の葬式が始まるのを、もう89年待っている。",
+    profile: [["種族", "未葬人＜まだ葬られていない者＞"], ["年齢", "外見16歳／死んでから89年"], ["性別", "女"], ["身長", "148cm"],
+      ["好きなもの", "静かな葬儀場、白い百合、冷めたミルク、誰にも踏まれていない雪"],
+      ["嫌いなもの", "鏡、自分の名前が呼ばれること、終わらないお別れ"]],
+    note: "胸のカメオの肖像は、次に死ぬ人の顔にゆっくり変わっていく。顔が完成したら、シロが迎えに来る。",
+    quote: "「大丈夫。痛くないようにするから。……わたしの時は、誰も来なかっただけ」"
+  },
+  mero: {
+    name: "メロ", en: "MERO", img: "assets/mero.jpg", alt: "",
+    poem: "「かわいい」って言われない日は、鏡の中で1歳ずつ腐っていく。<br>だから今日も世界で一番かわいく死にかけている。",
+    profile: [["種族", "人間"], ["年齢", "18歳"], ["性別", "女"], ["身長", "158cm"],
+      ["好きなもの", "頭のケーキ、激甘スイーツ、ピンク、褒め言葉、鏡"],
+      ["嫌いなもの", "苦いもの、無視、すっぴんを見られること、誕生日"]],
+    note: "頭のケーキは飾りじゃなく、自分の命のロウソク代わり。褒められると甘いものが食べたくなり、食べると若くいられる。",
+    quote: "「ねえ、今日のあたし、ちゃんと死ぬほどかわいい？」"
+  },
+  neru: {
+    name: "ネル", en: "NERU", img: "assets/neru.jpg", alt: "",
+    poem: "眠れない人の枕元に座って、最後の夢だけは優しくしてあげる。<br>代わりに、その人の「明日」をもらっていく。",
+    profile: [["種族", "使者＜眠りの天使＞"], ["年齢", "不明（本人は「起きた回数で数えてる」）"], ["性別", "女（自称）"], ["身長", "155cm"],
+      ["好きなもの", "昼寝、温かい布団、うさぎ、静かな病室、泡みたいに消える夢"],
+      ["嫌いなもの", "目覚まし時計、朝、コーヒー、起こされること"]],
+    note: "うさ耳フードは耳ではなく、眠れない人の声を拾うアンテナ。膝枕で眠らせた人の夢を食べて生きている。",
+    quote: "「もうちょっとだけ、起きてていいよ。夢の準備、まだ終わってないから」"
+  }
+};
+
 const $ = s => document.querySelector(s);
 const $$ = s => [...document.querySelectorAll(s)];
-const state = {mode:"daydream",view:"home",activeItem:null,activeTag:"all",settings:{bgm:false,sfx:true,sparkles:true,particles:true,glitch:true,motion:false,volume:35},favorites:[],logs:[],secretsFound:[],secretClicks:0};
-const STORAGE="dreamyAtelierState_v1";
-function loadState(){try{const saved=JSON.parse(localStorage.getItem(STORAGE)||"{}");Object.assign(state.settings,saved.settings||{});state.favorites=saved.favorites||[];state.secretsFound=saved.secretsFound||[];state.logs=saved.logs||[];}catch(e){}}
-function saveState(){localStorage.setItem(STORAGE,JSON.stringify({settings:state.settings,favorites:state.favorites,secretsFound:state.secretsFound,logs:state.logs}));}
-function logEvent(text){const d=new Date();state.logs.unshift({time:d.toLocaleTimeString("ja-JP",{hour:"2-digit",minute:"2-digit"}),text});state.logs=state.logs.slice(0,18);saveState();}
-function toast(msg){const el=$("#toast");el.textContent=msg;el.classList.add("show");clearTimeout(toast.timer);toast.timer=setTimeout(()=>el.classList.remove("show"),2400);}
-function playTone(freq=660,duration=.08,type="sine"){if(!state.settings.sfx)return;try{const ctx=new (window.AudioContext||window.webkitAudioContext)();const osc=ctx.createOscillator(),gain=ctx.createGain();osc.type=type;osc.frequency.value=freq;gain.gain.setValueAtTime(.045,ctx.currentTime);gain.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+duration);osc.connect(gain);gain.connect(ctx.destination);osc.start();osc.stop(ctx.currentTime+duration);osc.onended=()=>ctx.close();}catch(e){}}
-function playBgm(){if(!state.settings.bgm){toast("Add an audio file to assets to enable BGM.");return;}const path=state.mode==="daydream"?"assets/daydream.mp3":"assets/nightmare.mp3";let audio=$("#atelier-audio");if(!audio){audio=document.createElement("audio");audio.id="atelier-audio";audio.loop=true;document.body.appendChild(audio);}if(!audio.src.endsWith(path)){audio.src=path;}audio.volume=state.settings.volume/100;audio.play().catch(()=>toast("Place the matching MP3 file in assets and tap BGM again."));}
-function renderCurrent(){if(state.view==="home")renderHome();else if(state.view==="collection"){renderTags();renderCollection();}else if(state.view==="archive")renderArchive();else if(state.view==="secret")renderSecret();}
-function setMode(mode,withFlash=true){if(state.mode===mode)return;const flash=$("#mode-flash");if(withFlash){$("#mode-flash-text").textContent=mode==="nightmare"?"NIGHTMARE":"DAYDREAM";flash.classList.add("show");setTimeout(()=>flash.classList.remove("show"),900);}state.mode=mode;document.body.dataset.mode=mode;$("#mode-label").textContent=mode.toUpperCase();$("#mode-switch").classList.toggle("nightmare",mode==="nightmare");updateDaily();updateStatus();renderCurrent();logEvent(mode==="nightmare"?"MODE SHIFT / NIGHTMARE":"MODE SHIFT / DAYDREAM");if(state.settings.bgm){const audio=$("#atelier-audio");if(audio){audio.pause();audio.src=mode==="daydream"?"assets/daydream.mp3":"assets/nightmare.mp3";audio.play().catch(()=>{});}}}
-function updateDaily(){const arr=state.mode==="daydream"?dailyMessages:nightmareMessages;const day=Math.floor(Date.now()/86400000);const msg=arr[day%arr.length];$("#daily-message").textContent=msg;$("#archive-message").textContent=msg;$("#letter-date").textContent=new Date().toLocaleDateString("en-US",{year:"numeric",month:"long",day:"numeric"});}
-function updateStatus(){const night=state.mode==="nightmare";$("#home-status").textContent=night?"SIGNAL UNSTABLE":"STABLE & BLOOMING";$("#home-capacity").textContent=night?"??%":"68%";$("#home-weather").textContent=weatherLabel();$("#facility-status").textContent=night?"UNSTABLE":"STABLE";$("#facility-caption").textContent=night?"Some records are responding without permission.":"All dreams are safely stored.";}
-function weatherLabel(){const h=new Date().getHours();if(state.mode==="nightmare")return ["STATIC FOG","PALE RAIN","ASHEN MOON","FALSE SUN"][Math.floor(h/6)%4];return h<6?"MOONLIGHT":h<11?"SOFT SUNLIGHT":h<16?"CLEAR SKIES":h<20?"ROSE EVENING":"STARLIGHT";}
-function updateClock(){const now=new Date();$("#home-time").textContent=now.toLocaleTimeString("en-US",{hour:"2-digit",minute:"2-digit"});$("#home-weather").textContent=weatherLabel();}
-function artMarkup(kind="orb",title="",image=""){if(image)return `<img class="item-photo" src="${image}" alt="${escapeHtml(title)}">`;let symbol=kind==="plant"?"✿":kind==="ribbon"?"୨୧":kind==="doll"?"♧":kind==="flower"?"✿":"✧";return `<div class="art-orb"></div><div class="art-${kind==="plant"?"plant":kind==="ribbon"?"ribbon":"symbol"}">${kind==="plant"||kind==="ribbon"?symbol:""}</div><span class="placeholder-art">${title||symbol}</span>`;}
-function cardMarkup(item,index=0,secret=false){const favorite=state.favorites.includes(item.id);return `<article class="treasure-card ${secret?"secret-treasure":""}" data-item="${item.id}" style="animation-delay:${index*.07}s"><div class="treasure-image" style="background:${item.color||"linear-gradient(145deg,#5b3448,#302630)"}">${artMarkup(item.art,item.title.slice(0,1),item.image||"")}</div><div class="card-meta"><span>${item.category||"RESTRICTED"}</span><span>${favorite?"♥":"✧"} / ${item.id}</span></div><h3 class="card-title">${escapeHtml(item.title)}</h3><p class="card-description">${escapeHtml(item.description)}</p><div class="card-tags">${(item.tags||[]).slice(0,3).map(t=>`<span>${escapeHtml(t)}</span>`).join("")}</div><span class="card-arrow">↗</span></article>`;}
-function escapeHtml(str){return String(str).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
-function renderHome(){const preview=collections.slice(0,3);$("#home-preview").innerHTML=preview.map((x,i)=>cardMarkup(x,i)).join("");}
-function renderCollection(){const query=$("#search-input").value.trim().toLowerCase(),cat=$("#category-filter").value,sort=$("#sort-filter").value;let items=collections.filter(x=>(cat==="all"||x.category===cat)&&(state.activeTag==="all"||x.tags.includes(state.activeTag))&&(!query||[x.title,x.description,x.category,...x.tags].join(" ").toLowerCase().includes(query)));if(sort==="az")items.sort((a,b)=>a.title.localeCompare(b.title));if(sort==="newest")items.sort((a,b)=>b.date.localeCompare(a.date));$("#collection-grid").innerHTML=items.map((x,i)=>cardMarkup(x,i)).join("");$("#result-count").textContent=`${items.length} ITEMS`;$("#empty-state").classList.toggle("hidden",items.length>0);}
-function renderTags(){const tags=[...new Set(collections.flatMap(x=>x.tags))];$("#tag-row").innerHTML=[["all","ALL TAGS"],...tags.map(t=>[t,t.toUpperCase()])].map(([v,l])=>`<button class="tag-chip ${state.activeTag===v?"active":""}" data-tag="${v}">${l}</button>`).join("");}
-function initFilters(){const cats=[...new Set(collections.map(x=>x.category))];$("#category-filter").innerHTML='<option value="all">ALL CATEGORIES</option>'+cats.map(c=>`<option value="${c}">${c}</option>`).join("");}
-function showView(name,animate=true){const old=state.view;state.view=name;const transition=$("#transition-screen");if(animate){transition.classList.add("show");setTimeout(()=>{switchViewNow(name);transition.classList.remove("show");},220);}else switchViewNow(name);$$(".nav-link").forEach(b=>b.classList.toggle("active",b.dataset.nav===name));window.scrollTo({top:0,behavior:state.settings.motion?"auto":"smooth"});if(name==="archive")renderArchive();if(name==="collection"){renderTags();renderCollection();}if(name==="home")renderHome();if(old!==name)logEvent("PAGE OPENED / "+name.toUpperCase());}
-function switchViewNow(name){$$(".view").forEach(v=>v.classList.remove("active"));const target=$("#"+name+"-view");if(target)target.classList.add("active");}
-function openDetail(id,secret=false){const item=(secret?secretCollections:collections).find(x=>x.id===id);if(!item)return;state.activeItem={...item,secret};const fields=item.fields||[];$("#detail-index").textContent=`${secret?"RESTRICTED FILE":"COLLECTION"} / ${item.id}`;$("#detail-content").innerHTML=`<div class="detail-visual">${artMarkup(item.art,item.title.slice(0,1),item.image||"")}${secret?'<div class="mosaic-overlay"></div>':""}</div><div class="detail-copy"><p class="eyebrow">${secret?"RESTRICTED ARCHIVE":"THE ATELIER COLLECTION"} / ${item.category||"UNKNOWN"}</p><h1>${escapeHtml(item.title)}</h1><p class="detail-intro">${escapeHtml(item.description)}</p><div class="detail-fields">${fields.map(([k,v])=>`<div class="detail-field"><label>${escapeHtml(k)}</label><p>${secret&&Math.random()>.55?'<span class="redacted">████████████</span>':escapeHtml(v)}</p></div>`).join("")}</div><div class="detail-tags">${(item.tags||[]).map(t=>`<span>${escapeHtml(t)}</span>`).join("")}</div><div class="detail-actions">${secret?'<span class="restricted-label">⚠ CONTENT PARTIALLY WITHHELD</span>':`<button class="favorite-button ${state.favorites.includes(id)?"is-favorite":""}" id="favorite-detail">${state.favorites.includes(id)?"♥ SAVED":"♡ ADD TO FAVORITES"}</button>`}<button class="text-button" id="copy-item">COPY DETAILS ↗</button></div></div>`;showView("detail");if(secret){state.secretsFound=[...new Set([...state.secretsFound,id])];saveState();}logEvent(secret?"RESTRICTED FILE OPENED":"ITEM OPENED / "+item.title);}
-function renderArchive(){const night=state.mode==="nightmare";$("#archive-total").textContent=String(collections.length).padStart(3,"0");$("#secret-total").textContent=String(state.secretsFound.length).padStart(3,"0");$("#archive-capacity").textContent=night?"??%":"68%";$("#status-meter-fill").style.width=night?"93%":"68%";$("#access-log").innerHTML=state.logs.slice(0,9).map(l=>`<div class="log-entry"><time>${l.time}</time><span>${escapeHtml(l.text)}</span></div>`).join("")||'<p class="setting-hint">No records yet. Your visit will be recorded here.</p>';updateDaily();}
-function renderSecret(){const grid=$("#secret-grid");grid.innerHTML=secretCollections.map((item,i)=>`<article class="secret-card" data-secret="${item.id}"><div class="secret-image"><span class="placeholder-art">${item.art==="doll"?"♧":"✿"}</span><div class="mosaic-overlay"></div></div><h3>${item.title}</h3><p>${item.description.replace("owner field","<span class='redacted'>██████</span> owner field")}</p><div class="card-tags">${item.tags.map(t=>`<span>${t}</span>`).join("")}</div></article>`).join("");}
-function randomPick(){const item=collections[Math.floor(Math.random()*collections.length)];toast("A little treasure has chosen you.");playTone(880,.15,"triangle");setTimeout(()=>openDetail(item.id),500);}
-function openSecretRoom(){setMode("nightmare",false);showView("secret");renderSecret();logEvent("UNLISTED ROOM DISCOVERED");}
-function secretClick(){state.secretClicks++;if(state.secretClicks>=5){state.secretClicks=0;openSecretRoom();}else toast(`A tiny glimmer... (${state.secretClicks}/5)`);}
-function settingsOpen(){ $("#settings-drawer").classList.add("open");$("#drawer-scrim").classList.add("show");$("#settings-drawer").setAttribute("aria-hidden","false");}
-function settingsClose(){$("#settings-drawer").classList.remove("open");$("#drawer-scrim").classList.remove("show");$("#settings-drawer").setAttribute("aria-hidden","true");}
-function setToggle(id,key){const btn=$("#"+id);btn.classList.toggle("is-on",!!state.settings[key]);btn.setAttribute("aria-pressed",String(!!state.settings[key]));}
-function applySettings(){document.body.classList.toggle("no-glitch",!state.settings.glitch);document.body.classList.toggle("reduced-motion",state.settings.motion);setToggle("bgm-toggle","bgm");setToggle("sfx-toggle","sfx");setToggle("sparkle-toggle","sparkles");setToggle("particles-toggle","particles");setToggle("glitch-toggle","glitch");setToggle("motion-toggle","motion");$("#volume-range").value=state.settings.volume;$("#particle-layer").style.display=state.settings.particles?"block":"none";}
-function toggleSetting(id,key){state.settings[key]=!state.settings[key];applySettings();saveState();if(key==="bgm"&&state.settings.bgm)playBgm();if(key==="bgm"&&!state.settings.bgm){const a=$("#atelier-audio");if(a)a.pause();}}
-function makeParticle(x,y,cls="particle"){if(!state.settings.sparkles)return;const el=document.createElement("span");el.className=cls;el.textContent=["✧","✦","·","♡"][Math.floor(Math.random()*4)];el.style.left=x+"px";el.style.top=y+"px";$("#particle-layer").appendChild(el);setTimeout(()=>el.remove(),2600);}
-let lastParticle=0;document.addEventListener("pointermove",e=>{if(!state.settings.sparkles||window.matchMedia("(pointer:coarse)").matches)return;const now=Date.now();if(now-lastParticle<65)return;lastParticle=now;const el=document.createElement("span");el.className="cursor-spark";el.textContent=Math.random()>.5?"✧":"·";el.style.left=e.clientX+"px";el.style.top=e.clientY+"px";document.body.appendChild(el);setTimeout(()=>el.remove(),750);});
-document.addEventListener("click",e=>{if(state.settings.particles&&e.target.closest("button,.treasure-card"))makeParticle(e.clientX,e.clientY);});
-document.addEventListener("click",e=>{const card=e.target.closest("[data-item]");if(card){openDetail(card.dataset.item);playTone(720,.07);return;}const secret=e.target.closest("[data-secret]");if(secret){openDetail(secret.dataset.secret,true);return;}const tag=e.target.closest("[data-tag]");if(tag){state.activeTag=tag.dataset.tag;renderTags();renderCollection();}});
-$$("[data-nav]").forEach(b=>b.addEventListener("click",()=>showView(b.dataset.nav)));
-$$("[data-home]").forEach(b=>b.addEventListener("click",e=>{e.preventDefault();showView("home");}));
-$("#mode-switch").addEventListener("click",()=>setMode(state.mode==="daydream"?"nightmare":"daydream"));
-$("#settings-open").addEventListener("click",settingsOpen);$("#sound-toggle").addEventListener("click",settingsOpen);$("#settings-close").addEventListener("click",settingsClose);$("#drawer-scrim").addEventListener("click",settingsClose);
-$("#random-home").addEventListener("click",randomPick);$("#back-collection").addEventListener("click",()=>showView("collection"));$("#secret-back").addEventListener("click",()=>{setMode("daydream");showView("home");});
-$("#footer-secret").addEventListener("click",secretClick);
-$("#search-input").addEventListener("input",renderCollection);$("#category-filter").addEventListener("change",renderCollection);$("#sort-filter").addEventListener("change",renderCollection);$("#clear-filters").addEventListener("click",()=>{$("#search-input").value="";$("#category-filter").value="all";state.activeTag="all";renderTags();renderCollection();});
-$("#detail-content").addEventListener("click",e=>{if(e.target.closest("#favorite-detail")){const id=state.activeItem.id;state.favorites=state.favorites.includes(id)?state.favorites.filter(x=>x!==id):[...state.favorites,id];saveState();openDetail(id);return;}if(e.target.closest("#copy-item")){const item=state.activeItem;const txt=[item.title,item.description,...(item.fields||[]).map(x=>x.join(": "))].join("\n");navigator.clipboard?.writeText(txt).then(()=>toast("DETAILS COPIED")).catch(()=>toast("Copy is not available in this browser."));}});
-$("#bgm-toggle").addEventListener("click",()=>toggleSetting("bgm","bgm"));$("#sfx-toggle").addEventListener("click",()=>toggleSetting("sfx","sfx"));$("#sparkle-toggle").addEventListener("click",()=>toggleSetting("sparkles","sparkles"));$("#particles-toggle").addEventListener("click",()=>toggleSetting("particles","particles"));$("#glitch-toggle").addEventListener("click",()=>toggleSetting("glitch","glitch"));$("#motion-toggle").addEventListener("click",()=>toggleSetting("motion","motion"));
-$("#volume-range").addEventListener("input",e=>{state.settings.volume=+e.target.value;const a=$("#atelier-audio");if(a)a.volume=state.settings.volume/100;saveState();});
-$("#settings-reset").addEventListener("click",()=>{state.settings={bgm:false,sfx:true,sparkles:true,particles:true,glitch:true,motion:false,volume:35};applySettings();saveState();toast("SETTINGS RESET");});
-window.addEventListener("keydown",e=>{if(e.key==="Escape"){settingsClose();if(state.view==="detail")showView("collection");}});
-function boot(){loadState();initFilters();renderHome();renderTags();renderCollection();updateDaily();updateStatus();updateClock();renderArchive();renderSecret();applySettings();logEvent("ATELIER SESSION STARTED");setInterval(updateClock,30000);setInterval(()=>{if(state.settings.particles&&Math.random()>.45)makeParticle(Math.random()*innerWidth,innerHeight-20);},1800);if(state.mode!=="daydream")setMode("daydream",false);}
-boot();
+
+function show(id) {
+  ["#home-view", "#char-view", "#secret-view"].forEach(v => $(v).classList.add("hidden"));
+  $(id).classList.remove("hidden");
+  window.scrollTo({ top: 0 });
+}
+
+function openChar(key) {
+  const c = CHARS[key];
+  if (!c) return;
+  $("#char-content").innerHTML = `
+    <div class="char-hero">
+      <img class="main" src="${c.img}" alt="${c.name}">
+      <h2 class="char-name">${c.name}<small>${c.en}</small></h2>
+      <p class="char-poem">${c.poem}</p>
+      <dl class="char-profile">${c.profile.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join("")}</dl>
+      <p class="char-poem">${c.note}</p>
+      <p class="char-quote">${c.quote}</p>
+      ${c.alt ? `<img class="char-alt photo" src="${c.alt}" alt="${c.name} もう1枚">` : ""}
+    </div>`;
+  show("#char-view");
+}
+
+$("#gate-cameo").addEventListener("click", () => {
+  $("#gate").classList.add("hidden");
+  $("#room").classList.remove("hidden");
+  window.scrollTo({ top: 0 });
+});
+$$(".char-icon").forEach(b => b.addEventListener("click", () => openChar(b.dataset.char)));
+$("#back-home").addEventListener("click", () => show("#home-view"));
+$("#back-from-secret").addEventListener("click", () => { document.body.classList.remove("nightmare"); show("#home-view"); });
+
+let starClicks = 0;
+$("#foot-star").addEventListener("click", () => {
+  starClicks++;
+  if (starClicks >= 5) {
+    starClicks = 0;
+    document.body.classList.add("nightmare");
+    show("#secret-view");
+  }
+});
